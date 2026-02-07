@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Te amo 💖</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<script src="script-amor.js"></script>
+
+
+<body class="pagina-amor">
+
+    <div class="container">
+        <img src="img/gifSnoopy2.gif" alt="Imagen bonita" class="imagen">
+
+        <h1>¡Mi vida, sabía que ibas a decir qué "sí" ♥️!</h1>
+
+        <button id="btn-musica" class="boton-romantico">
+            ▶ Contigo estoy es gana'o
+        </button>
+
+    </div>
+
+    <audio id="musica" loop>
+        <source src="audio/meLaJuegoToa.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- JS AL FINAL, SIEMPRE -->
+    <script>
+        const btnMusica = document.getElementById("btn-musica");
+        const musica = document.getElementById("musica");
+
+        btnMusica.addEventListener("click", () => {
+            if (musica.paused) {
+                musica.play();
+                btnMusica.textContent = "⏸";
+            } else {
+                musica.pause();
+                btnMusica.textContent = "▶ contigo estoy es gana'o";
+            }
+        });
+    </script>
+
+</body>
+</html>
